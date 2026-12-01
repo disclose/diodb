@@ -8054,6 +8054,13 @@
       "contact_email": "security@free.law"
    },
    {
+      "program_name": "FreeBSD",
+      "policy_url": "https://www.freebsd.org/security/reporting/",
+      "contact_email": "secteam@FreeBSD.org",
+      "offers_bounty": "no",
+      "public_disclosure": ""
+   },
+   {
       "program_name": "Freelancer",
       "policy_url": "https://www.freelancer.com/about/security",
       "launch_date": "",
