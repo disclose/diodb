@@ -19370,6 +19370,23 @@
       "policy_url_status": "alive"
    },
    {
+      "program_name": "TITAN Capital Forensics LLC",
+      "policy_url": "https://github.com/titan-capital-forensics/.github/blob/main/SECURITY.md",
+      "contact_email": "audit@titancapitalforensics.com",
+      "launch_date": "2026-12-01",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "hall_of_fame": "",
+      "safe_harbor": "full",
+      "public_disclosure": "co-ordinated",
+      "disclosure_timeline_days": 90,
+      "pgp_key": "https://titancapitalforensics.com/.well-known/pgp-key.txt",
+      "hiring": "",
+      "securitytxt_url": "https://titancapitalforensics.com/.well-known/security.txt",
+      "preferred_languages": "en",
+      "policy_url_status": "alive"
+   },
+   {
       "program_name": "TTS",
       "policy_url": "https://github.com/18F/vulnerability-disclosure-policy/blob/master/vulnerability-disclosure-policy.md",
       "contact_url": "https://hackerone.com/tts",
