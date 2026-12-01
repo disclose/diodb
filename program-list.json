@@ -14396,9 +14396,9 @@
    },
    {
       "program_name": "OpenSSL",
-      "policy_url": "https://www.openssl.org/community/#securityreports",
+      "policy_url": "https://openssl-library.org/policies/general/security-policy/",
       "launch_date": "",
-      "offers_bounty": "yes",
+      "offers_bounty": "no",
       "offers_swag": false,
       "hall_of_fame": "",
       "safe_harbor": "none",
