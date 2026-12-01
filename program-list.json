@@ -15535,6 +15535,12 @@
       "contact_email": "itsecure@prc.gov"
    },
    {
+      "program_name": "PostgreSQL",
+      "policy_url": "https://www.postgresql.org/support/security/",
+      "contact_email": "security@postgresql.org",
+      "public_disclosure": ""
+   },
+   {
       "program_name": "Postman",
       "policy_url": "https://www.postman.com/security/vulnerability-reporting/",
       "launch_date": "",
