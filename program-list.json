@@ -15874,9 +15874,9 @@
    },
    {
       "program_name": "Python",
-      "policy_url": "https://www.python.org/news/security/",
+      "policy_url": "https://www.python.org/dev/security/",
       "launch_date": "",
-      "offers_bounty": "yes",
+      "offers_bounty": "no",
       "offers_swag": false,
       "hall_of_fame": "",
       "safe_harbor": "none",
