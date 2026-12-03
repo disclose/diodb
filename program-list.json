@@ -9333,6 +9333,22 @@
       "contact_email": "technology@hindawi.com"
    },
    {
+      "program_name": "Hiperlink Digital",
+      "policy_url": "https://hiperlink.digital/security-policy/",
+      "launch_date": "2026-12-03",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "safe_harbor": "partial",
+      "public_disclosure": "co-ordinated",
+      "disclosure_timeline_days": 90,
+      "pgp_key": "",
+      "hiring": "",
+      "securitytxt_url": "https://hiperlink.digital/.well-known/security.txt",
+      "preferred_languages": "en, hr",
+      "policy_url_status": "alive",
+      "contact_email": "info@hiperlink.digital"
+   },
+   {
       "program_name": "HitBTC",
       "policy_url": "https://hitbtc.com/bug-report",
       "contact_url": "https://hitbtc.com/bug-report",
