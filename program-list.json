@@ -8342,6 +8342,18 @@
       "policy_url_status": "alive"
    },
    {
+      "program_name": "GeePower",
+      "policy_url": "https://www.geepoweress.com/security-policy",
+      "policy_url_status": "alive",
+      "contact_email": "support@geepoweress.com",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "safe_harbor": "full",
+      "public_disclosure": "",
+      "securitytxt_url": "https://www.geepoweress.com/.well-known/security.txt",
+      "preferred_languages": "en"
+   },
+   {
       "program_name": "Gemfury",
       "policy_url": "https://fury.co/security",
       "launch_date": "",
