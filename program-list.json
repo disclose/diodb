@@ -1074,6 +1074,19 @@
       "policy_url_status": "dead"
    },
    {
+      "program_name": "Alvor",
+      "policy_url": "https://alvor.io/vulnerability-disclosure",
+      "policy_url_status": "alive",
+      "contact_url": "https://alvor.io/vulnerability-disclosure",
+      "launch_date": "",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "safe_harbor": "partial",
+      "public_disclosure": "discretionary",
+      "securitytxt_url": "https://alvor.io/.well-known/security.txt",
+      "preferred_languages": "en"
+   },
+   {
       "program_name": "AlwaysData",
       "policy_url": "https://www.alwaysdata.com/en/bug-bounty/",
       "contact_url": "https://admin.alwaysdata.com/support/",
