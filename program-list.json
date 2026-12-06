@@ -38940,5 +38940,19 @@
       "preferred_languages": "",
       "policy_url_status": "alive",
       "contact_email": "security@tv2.dk"
+   },
+   {
+      "program_name": "Çentik",
+      "policy_url": "https://centik.app/en/security",
+      "policy_url_status": "alive",
+      "contact_email": "hello@centik.app",
+      "launch_date": "2026-12-06",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "safe_harbor": "partial",
+      "public_disclosure": "co-ordinated",
+      "disclosure_timeline_days": 90,
+      "securitytxt_url": "https://centik.app/.well-known/security.txt",
+      "preferred_languages": "tr, en"
    }
 ]
