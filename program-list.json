@@ -13038,6 +13038,20 @@
       "contact_email": "responsibledisclosure@cyncsoftware.com"
    },
    {
+      "program_name": "NEPA Designs - Project Anthracite",
+      "policy_url": "https://nepadesigns.com/projectanthracite",
+      "contact_email": "projectanthracite@nepadesigns.com",
+      "offers_bounty": "partial",
+      "offers_swag": false,
+      "hall_of_fame": "https://nepadesigns.com/projectanthracite.php#acknowledgements",
+      "safe_harbor": "partial",
+      "public_disclosure": "discretionary",
+      "pgp_key": "https://nepadesigns.com/anthracite-public.asc",
+      "securitytxt_url": "https://nepadesigns.com/.well-known/security.txt",
+      "preferred_languages": "en",
+      "policy_url_status": "alive"
+   },
+   {
       "program_name": "NETGEAR Cash Rewards",
       "policy_url": "https://bugcrowd.com/netgear",
       "contact_url": "https://bugcrowd.com/netgear/report",
