@@ -37506,6 +37506,19 @@
       "contact_email": "support@tidio.net"
    },
    {
+      "program_name": "tiswa",
+      "policy_url": "https://tiswa.app/en/trust/#report",
+      "policy_url_status": "alive",
+      "contact_email": "partners@tiswa.app",
+      "launch_date": "2026-12-07",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "safe_harbor": "full",
+      "public_disclosure": "discretionary",
+      "securitytxt_url": "https://tiswa.app/.well-known/security.txt",
+      "preferred_languages": "en, ar"
+   },
+   {
       "program_name": "tjhsst.edu",
       "policy_url": "https://tjhsst.edu/security/policy.txt",
       "launch_date": "",
