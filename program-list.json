@@ -13086,6 +13086,23 @@
       "contact_email": "disclosure@ngahr.com"
    },
    {
+      "program_name": "NiroCare AI",
+      "policy_url": "https://nirocareai.com/legal/en/security/",
+      "policy_url_status": "alive",
+      "contact_email": "info@nirocareai.com",
+      "launch_date": "2026-12-10",
+      "offers_bounty": "no",
+      "offers_swag": "",
+      "hall_of_fame": "",
+      "safe_harbor": "full",
+      "public_disclosure": "co-ordinated",
+      "disclosure_timeline_days": 90,
+      "pgp_key": "",
+      "hiring": "",
+      "securitytxt_url": "https://nirocareai.com/.well-known/security.txt",
+      "preferred_languages": "en, tr, fa, es"
+   },
+   {
       "program_name": "NOS Comunicações S.A.",
       "policy_url": "https://www.nos.pt/en/institutional/sustainability/responsible-conduct/security-and-privacy/cybersecurity-responsible-disclosure-of-vulnerabilities",
       "contact_url": "https://www.nos.pt/.well-known/security.txt",
