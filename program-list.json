@@ -15230,6 +15230,22 @@
       "contact_email": "productsecurity@philips.com"
    },
    {
+      "program_name": "Pineido",
+      "policy_url": "https://pineido.com/trust/#report-a-vulnerability",
+      "launch_date": "",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "hall_of_fame": "",
+      "safe_harbor": "none",
+      "public_disclosure": "co-ordinated",
+      "pgp_key": "",
+      "hiring": "",
+      "securitytxt_url": "https://pineido.com/.well-known/security.txt",
+      "preferred_languages": "en",
+      "policy_url_status": "alive",
+      "contact_email": "security@pineido.com"
+   },
+   {
       "program_name": "Ping",
       "policy_url": "https://www.pingidentity.com/en/company/security-at-ping-identity.html",
       "contact_url": "https://support.pingidentity.com/s/security-vulnerability",
