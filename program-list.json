@@ -20074,6 +20074,23 @@
       "contact_email": "support@transloadit.com"
    },
    {
+      "program_name": "TrekMail",
+      "policy_url": "https://trekmail.net/security",
+      "contact_url": "https://trekmail.net/security",
+      "contact_email": "",
+      "launch_date": "2026-01-17",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "hall_of_fame": "https://trekmail.net/security/hall-of-fame",
+      "safe_harbor": "partial",
+      "public_disclosure": "co-ordinated",
+      "securitytxt_url": "https://trekmail.net/.well-known/security.txt",
+      "preferred_languages": "en",
+      "pgp_key": "",
+      "hiring": "",
+      "policy_url_status": "alive"
+   },
+   {
       "program_name": "Trello",
       "policy_url": "https://bugcrowd.com/trello",
       "contact_url": "https://bugcrowd.com/trello/report",
