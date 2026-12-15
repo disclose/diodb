@@ -882,6 +882,20 @@
       "policy_url_status": "alive"
    },
    {
+      "program_name": "Al's-Ops LLC",
+      "policy_url": "https://alsopss.com/security",
+      "contact_email": "security@vigilhold.com",
+      "launch_date": "2026-12-15",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "safe_harbor": "full",
+      "public_disclosure": "co-ordinated",
+      "disclosure_timeline_days": 90,
+      "securitytxt_url": "https://alsopss.com/.well-known/security.txt",
+      "preferred_languages": "en",
+      "policy_url_status": "alive"
+   },
+   {
       "program_name": "Alaska Air",
       "policy_url": "https://www.alaskaair.com/content/about-us/site-info/report-site-security-issues",
       "contact_url": "https://www.alaskaair.com/content/about-us/site-info/report-site-security-issues",
