@@ -15679,6 +15679,20 @@
       "contact_email": "soc@pclob.gov"
    },
    {
+      "program_name": "PrivateByte",
+      "policy_url": "https://privatebyte.com/security",
+      "contact_email": "security@privatebyte.com",
+      "contact_url": "https://privatebyte.com/security",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "safe_harbor": "full",
+      "public_disclosure": "discretionary",
+      "pgp_key": "https://privatebyte.com/.well-known/pgp-key.txt",
+      "securitytxt_url": "https://privatebyte.com/.well-known/security.txt",
+      "preferred_languages": "en",
+      "policy_url_status": "alive"
+   },
+   {
       "program_name": "Proctorio Public Bug Bounty Program",
       "policy_url": "https://www.hckrt.com/Catalog/Program?alias=proctorio",
       "contact_url": "https://www.hckrt.com/Catalog/Program?alias=proctorio",
