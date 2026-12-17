@@ -432,6 +432,22 @@
       "contact_email": "sec.report@avg.com"
    },
    {
+      "program_name": "AWeber",
+      "policy_url": "https://www.aweber.com/responsible-disclosure.htm",
+      "policy_url_status": "alive",
+      "contact_email": "security@aweber.com",
+      "launch_date": "",
+      "offers_bounty": "partial",
+      "offers_swag": true,
+      "hall_of_fame": "",
+      "safe_harbor": "partial",
+      "public_disclosure": "co-ordinated",
+      "pgp_key": "",
+      "hiring": "https://www.aweber.com/careers.htm",
+      "securitytxt_url": "https://www.aweber.com/.well-known/security.txt",
+      "preferred_languages": "en"
+   },
+   {
       "program_name": "AXIS OS",
       "policy_url": "https://bugcrowd.com/engagements/axis-os-public",
       "contact_url": "https://bugcrowd.com/engagements/axis-os-public",
