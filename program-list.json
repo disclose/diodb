@@ -21067,6 +21067,23 @@
       "contact_email": "vuln@vdoo.com"
    },
    {
+      "program_name": "VeerSwap",
+      "policy_url": "https://veerswap.com/security",
+      "contact_url": "mailto:support@veerswap.com",
+      "launch_date": "",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "hall_of_fame": "",
+      "safe_harbor": "",
+      "public_disclosure": "",
+      "pgp_key": "",
+      "hiring": "",
+      "securitytxt_url": "https://veerswap.com/.well-known/security.txt",
+      "preferred_languages": "en",
+      "policy_url_status": "alive",
+      "contact_email": "support@veerswap.com"
+   },
+   {
       "program_name": "Veracode",
       "policy_url": "https://www.veracode.com/legal-privacy/responsible-disclosure-policy",
       "launch_date": "",
