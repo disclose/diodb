@@ -1436,6 +1436,23 @@
       "policy_url_status": "alive"
    },
    {
+      "program_name": "ArabyHost",
+      "policy_url": "https://arabyhost.com/en/legal/security/",
+      "contact_url": "mailto:support@arabyhost.com",
+      "launch_date": "2026-12-22",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "hall_of_fame": "",
+      "safe_harbor": "none",
+      "public_disclosure": "co-ordinated",
+      "pgp_key": "",
+      "hiring": "",
+      "securitytxt_url": "https://arabyhost.com/.well-known/security.txt",
+      "preferred_languages": "ar, en",
+      "policy_url_status": "alive",
+      "contact_email": "support@arabyhost.com"
+   },
+   {
       "program_name": "Aragon",
       "policy_url": "https://blog.aragon.org/aragon-network-bug-bounty/",
       "launch_date": "",
