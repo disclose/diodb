@@ -7878,6 +7878,24 @@
       "policy_url_status": "alive"
    },
    {
+      "program_name": "Foresight Convergent Labs",
+      "policy_url": "https://foresightconvergentlabs.com/bug-bounty",
+      "policy_url_status": "alive",
+      "contact_url": "",
+      "contact_email": "admin@foresightconvergentlabs.com",
+      "launch_date": "2026-12-22",
+      "offers_bounty": "yes",
+      "offers_swag": false,
+      "hall_of_fame": "https://foresightconvergentlabs.com/bug-bounty",
+      "safe_harbor": "full",
+      "public_disclosure": "co-ordinated",
+      "disclosure_timeline_days": 90,
+      "pgp_key": "",
+      "hiring": "",
+      "securitytxt_url": "https://foresightconvergentlabs.com/.well-known/security.txt",
+      "preferred_languages": "en"
+   },
+   {
       "program_name": "Forhosting",
       "policy_url": "https://www.forhosting.pro/responsibledisclosure",
       "launch_date": "",
