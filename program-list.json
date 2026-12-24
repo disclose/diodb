@@ -17399,6 +17399,19 @@
       "contact_email": "support@secpoint.com"
    },
    {
+      "program_name": "Secle",
+      "policy_url": "https://secle.dev/security/",
+      "contact_url": "mailto:security@secle.dev",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "safe_harbor": "partial",
+      "public_disclosure": "",
+      "securitytxt_url": "https://secle.dev/.well-known/security.txt",
+      "preferred_languages": "en, es",
+      "policy_url_status": "alive",
+      "contact_email": "security@secle.dev"
+   },
+   {
       "program_name": "SecondStreet",
       "policy_url": "https://www.secondstreet.com/product-security-responsible-disclosure-policy",
       "launch_date": "",
