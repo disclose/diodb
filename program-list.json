@@ -16499,6 +16499,22 @@
       "contact_email": "security@redstor.com"
    },
    {
+      "program_name": "Reference Source",
+      "policy_url": "https://referencesource.org/security/",
+      "contact_email": "contact@referencesource.org",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "pgp_key": "",
+      "hall_of_fame": "",
+      "hiring": "",
+      "launch_date": "2026-12-24",
+      "policy_url_status": "alive",
+      "preferred_languages": "en",
+      "public_disclosure": "discretionary",
+      "safe_harbor": "none",
+      "securitytxt_url": "https://referencesource.org/.well-known/security.txt"
+   },
+   {
       "program_name": "Refereum",
       "policy_url": "https://hackerone.com/refereum",
       "contact_url": "https://hackerone.com/refereum",
