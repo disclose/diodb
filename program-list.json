@@ -2045,6 +2045,23 @@
       "contact_email": "vulnerability@voyages.com.au"
    },
    {
+      "program_name": "Aykiz Intelligence",
+      "policy_url": "https://aykizintelligence.com/security/",
+      "contact_url": "",
+      "contact_email": "ai@aykizintelligence.com",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "pgp_key": "",
+      "hall_of_fame": "",
+      "hiring": "",
+      "launch_date": "",
+      "policy_url_status": "alive",
+      "preferred_languages": "en, bn",
+      "public_disclosure": "co-ordinated",
+      "safe_harbor": "partial",
+      "securitytxt_url": "https://aykizintelligence.com/.well-known/security.txt"
+   },
+   {
       "program_name": "Azimo",
       "policy_url": "https://azimo.com/en/lp/responsible-disclosure",
       "launch_date": "",
