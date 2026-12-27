@@ -3611,6 +3611,22 @@
       "policy_url_status": "alive"
    },
    {
+      "program_name": "CallsAround",
+      "policy_url": "https://callsaround.com/security",
+      "launch_date": "",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "hall_of_fame": "",
+      "safe_harbor": "none",
+      "public_disclosure": "",
+      "pgp_key": "",
+      "hiring": "",
+      "securitytxt_url": "https://callsaround.com/.well-known/security.txt",
+      "preferred_languages": "en",
+      "policy_url_status": "alive",
+      "contact_email": "support@callsaround.com"
+   },
+   {
       "program_name": "Campaign Monitor",
       "policy_url": "https://www.campaignmonitor.com/trust/report-a-vulnerability/",
       "contact_url": "https://www.campaignmonitor.com/trust/report-a-vulnerability/",
@@ -7926,6 +7942,22 @@
       "contact_email": "security@fountain.com"
    },
    {
+      "program_name": "FourSight",
+      "policy_url": "https://foursight.cloud/security",
+      "launch_date": "",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "hall_of_fame": "",
+      "safe_harbor": "partial",
+      "public_disclosure": "",
+      "pgp_key": "",
+      "hiring": "",
+      "securitytxt_url": "https://foursight.cloud/.well-known/security.txt",
+      "preferred_languages": "en",
+      "policy_url_status": "alive",
+      "contact_email": "security@foursight.cloud"
+   },
+   {
       "program_name": "Foursquare",
       "policy_url": "https://foursquare.com/about/security",
       "launch_date": "",
@@ -8020,6 +8052,22 @@
       "preferred_languages": "",
       "policy_url_status": "alive",
       "contact_email": "security@franconnect.com"
+   },
+   {
+      "program_name": "Franexis",
+      "policy_url": "https://franexis.com/security",
+      "launch_date": "",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "hall_of_fame": "",
+      "safe_harbor": "none",
+      "public_disclosure": "",
+      "pgp_key": "",
+      "hiring": "",
+      "securitytxt_url": "https://franexis.com/.well-known/security.txt",
+      "preferred_languages": "en",
+      "policy_url_status": "alive",
+      "contact_email": "security@franexis.com"
    },
    {
       "program_name": "Frax Finance",
@@ -10296,6 +10344,22 @@
       "policy_url_status": "alive"
    },
    {
+      "program_name": "ItemStage",
+      "policy_url": "https://itemstage.com/security",
+      "launch_date": "",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "hall_of_fame": "",
+      "safe_harbor": "none",
+      "public_disclosure": "",
+      "pgp_key": "",
+      "hiring": "",
+      "securitytxt_url": "https://itemstage.com/.well-known/security.txt",
+      "preferred_languages": "en",
+      "policy_url_status": "alive",
+      "contact_email": "security@itemstage.com"
+   },
+   {
       "program_name": "Iterable",
       "policy_url": "https://iterable.com/trust/responsible-disclosure-policy/",
       "launch_date": "",
@@ -11431,6 +11495,23 @@
       "securitytxt_url": "",
       "preferred_languages": "",
       "policy_url_status": "alive"
+   },
+   {
+      "program_name": "LinkPilot",
+      "policy_url": "https://uselinkpilot.com/security-architecture",
+      "launch_date": "",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "hall_of_fame": "",
+      "safe_harbor": "none",
+      "public_disclosure": "",
+      "pgp_key": "",
+      "hiring": "",
+      "securitytxt_url": "https://uselinkpilot.com/.well-known/security.txt",
+      "preferred_languages": "en",
+      "policy_url_status": "alive",
+      "contact_url": "https://uselinkpilot.com/report",
+      "contact_email": "support@uselinkpilot.com"
    },
    {
       "program_name": "Linkedin",
