@@ -21051,6 +21051,22 @@
       "policy_url_status": "alive"
    },
    {
+      "program_name": "VaultKeepR",
+      "policy_url": "https://vaultkeepr.xyz/security",
+      "launch_date": "",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "hall_of_fame": "",
+      "safe_harbor": "partial",
+      "public_disclosure": "",
+      "pgp_key": "https://vaultkeepr.xyz/security.asc",
+      "hiring": "",
+      "securitytxt_url": "https://vaultkeepr.xyz/.well-known/security.txt",
+      "preferred_languages": "en, fr",
+      "policy_url_status": "alive",
+      "contact_email": "security@vaultkeepr.xyz"
+   },
+   {
       "program_name": "Vdoo",
       "policy_url": "https://www.vdoo.com/disclosures",
       "launch_date": "",
