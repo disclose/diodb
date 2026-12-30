@@ -19450,6 +19450,20 @@
       "contact_email": "security@talentwall.io"
    },
    {
+      "program_name": "Talkie",
+      "policy_url": "https://mytalkie.app/security",
+      "contact_email": "support@mytalkie.app",
+      "launch_date": "2026-12-30",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "safe_harbor": "none",
+      "public_disclosure": "co-ordinated",
+      "disclosure_timeline_days": 90,
+      "securitytxt_url": "https://mytalkie.app/.well-known/security.txt",
+      "preferred_languages": "en",
+      "policy_url_status": "alive"
+   },
+   {
       "program_name": "Tally",
       "policy_url": "https://www.meettally.com/rvd/",
       "launch_date": "",
