@@ -20890,6 +20890,24 @@
       "contact_email": "security@ushahidi.com"
    },
    {
+      "program_name": "Utilvo",
+      "policy_url": "https://utilvo.com/privacy",
+      "contact_url": "https://utilvo.com/contact",
+      "contact_email": "info@utilvo.com",
+      "launch_date": "2026-08-26",
+      "offers_bounty": "no",
+      "offers_swag": false,
+      "hall_of_fame": "",
+      "safe_harbor": "full",
+      "public_disclosure": "co-ordinated",
+      "disclosure_timeline_days": 90,
+      "pgp_key": "https://keyserver.ubuntu.com/pks/lookup?op=get&search=0xACA51017898D86F9505122A18296FEFA859E8A0C",
+      "hiring": "",
+      "securitytxt_url": "",
+      "preferred_languages": "en, ar",
+      "policy_url_status": "alive"
+   },
+   {
       "program_name": "VHX",
       "policy_url": "https://hackerone.com/vhx",
       "contact_url": "https://hackerone.com/vhx",
